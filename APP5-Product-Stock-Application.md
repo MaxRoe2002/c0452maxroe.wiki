@@ -57,16 +57,16 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
+| 01 | Add Product | id = 101,<br/> Name = "Samsung Galaxy S20" | Product added | Added the product | |
+| 02 | Add Product | id = 102,<br/> Name = "Apple iPhone 12" | Product added | Added the product | |
+| 03 | Add Product | id = 103,<br/> Name = "Google Pixel 4A" | Product added | Added the product | |
+| 04 | Add Product | id = 104,<br/> Name = "Apple iPhone 11" | Product added | Added the product | |
+| 05 | Add Product | id = 105,<br/> Name = "Samsung Galaxy A51" | Product added | Added the product  | |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | Error message was shown saying it had a duplicate ID |  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
+| 10 | Print All Products | Print Chosen | 4 products listed | Printed all products | |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
 | 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
 | 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   

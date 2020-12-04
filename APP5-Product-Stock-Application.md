@@ -77,8 +77,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 7.txt](https://github.com/MaxRoe2002/c0452maxroe/blob/master/app05-stock/APP%205%20Testing%201-7.txt)   
+[Tests 8 to 17.txt](https://github.com/MaxRoe2002/c0452maxroe/blob/master/app05-stock/APP%205%20Testing%208-15)   
+[Search testing.txt](https://github.com/MaxRoe2002/c0452maxroe/blob/master/app05-stock/APP%205%20Testing%20search.txt_
+[Negative amount testing.txt](https://github.com/MaxRoe2002/c0452maxroe/blob/master/app05-stock/APP%205%20Testing%20Negative%20Amounts.txt)
 
 ## Evaluation (10  Marks)
 * Stock manager provide access to the Stock ArrayList

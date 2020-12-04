@@ -64,16 +64,16 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 05 | Add Product | id = 105,<br/> Name = "Samsung Galaxy A51" | Product added | Added the product  | |
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | Error message was shown saying it had a duplicate ID |  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
+| 08 | Remove Product | id = 113| Product removed | Product was removed | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
 | 10 | Print All Products | Print Chosen | 4 products listed | Printed all products | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 11 | Deliver Product | id = 105,<br/> amount = 1 | quantity = 1 | Delivered a product | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Didn't deliver a product because of a negative ID | |
+| 13 | Sell Product | id = 105,<br/> amount = 1 | quantity = 1 | Sold a product | |   
+| 14 | Sell Product<br/>(> stock) | id = 102,<br/> amount = 1 | quantity = 0 |  Didn't sell the product because of no quantity| |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Error came up saying that you can't sell a negative number | |   
+| 16 | Search Product | name = "iphone" | 1 Product Listed | All iphone products were listed  | |
+| 17 | Low Stock | amount = 2 | All Products Listed | All products listed that had a stock level lower than 2 | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 

@@ -83,4 +83,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Negative amount testing.txt](https://github.com/MaxRoe2002/c0452maxroe/blob/master/app05-stock/APP%205%20Testing%20Negative%20Amounts.txt)
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+1. A code to store all of the available products so the user can see their options.
+2. A basket so that the user can see what they have in their basket so they don't end up buying multiple of one item.
+3. Add a code so that the user can see the prices of all the products.
+4. Add a method so that the user can see all the products that are in stock to make it quicker for them to find a product they want.
+5. Add a print details function so that the user can see the specifications of the phones and don't have to google search them.
+
